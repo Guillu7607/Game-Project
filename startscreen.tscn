@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cc8dq7lttmbsx"]
+
+[ext_resource type="Script" uid="uid://nrj8dabku5u8" path="res://scripts/Start.gd" id="1_8hh42"]
+
+[node name="Startscreen" type="CanvasLayer" unique_id=853357037]
+script = ExtResource("1_8hh42")
+
+[node name="Button" type="Button" parent="." unique_id=150179683]
+offset_left = 244.0
+offset_top = 89.0
+offset_right = 858.0
+offset_bottom = 554.0
+text = "EMPEZAR"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

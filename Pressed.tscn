@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dqwp7qc6fjcqc"]
+
+[ext_resource type="Script" uid="uid://kqggghlgbu18" path="res://timedown.gd" id="1_n5cx3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+
+[node name="TimerArea" type="Area2D" unique_id=542180720]
+script = ExtResource("1_n5cx3")
+
+[node name="Timer" type="Timer" parent="." unique_id=1442025556]
+wait_time = 60.0
+one_shot = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1948741044]
+position = Vector2(485, 354)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

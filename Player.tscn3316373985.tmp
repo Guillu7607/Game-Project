@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dek0kq415x4tb"]
+
+[ext_resource type="Script" uid="uid://bp6nopnc100a" path="res://scripts/Gravity.gd" id="1_kpjcp"]
+[ext_resource type="Texture2D" uid="uid://bdj6xrkx1c316" path="res://Sprites/player2.png" id="2_kne1u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rmy57"]
+size = Vector2(14, 26)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1586578123]
+script = ExtResource("1_kpjcp")
+
+[node name="jug" type="Sprite2D" parent="." unique_id=31109158]
+position = Vector2(160, 406)
+texture = ExtResource("2_kne1u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=603098382]
+position = Vector2(159, 409)
+shape = SubResource("RectangleShape2D_rmy57")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=483797179]
+position = Vector2(161, 288)
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+
+[node name="Coyote" type="Timer" parent="." unique_id=542880817]
+wait_time = 0.15
+one_shot = true

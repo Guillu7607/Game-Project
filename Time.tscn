@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://i3m0k8btuk8u"]
+
+[node name="Label" type="Label" unique_id=811634258]
+offset_right = 40.0
+offset_bottom = 23.0
